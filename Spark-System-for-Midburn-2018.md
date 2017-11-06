@@ -1,9 +1,15 @@
-## Spark Modules
+# Spark Modules
 The Spark is the main BurnOS kernel.
-Its group of 
+Its group modules to create a full working Burn Event.
+
+## User Management
+The spark manage all the Burn Organization users. The Authenticate method is done thru external systems that holds the burn profiles (on MIDBURN event, the drupal billing system is the main profile system). 
+### The flow
+Once a user is logged into the system, the spark check 
 
 ### Event Manager-
-
+The Event manager, is an editor to manage the events and its properties.
+Each burn event has a start date, and end date, and additional parameters of the groups 
 
 Create a new event
 Setting event properties:
