@@ -1,6 +1,6 @@
 # Spark Modules
 The Spark is the main BurnOS kernel.
-Its group modules to create a full working Burn Event.
+It allow to manage a full Burn event: Managing Users, Tools for managing communities and ticketing/gate management.
 
 ## User Management
 The spark manage all the Burn Organization users. The Authenticate method is done thru external systems that holds the burn profiles (on MIDBURN event, the drupal billing system is the main profile system). 
@@ -26,6 +26,7 @@ Each burn event has a start date, and end date, and additional parameters of the
         * Art Installation Groups
     * Start date + end date to create new Camps
     * For each group, files schema for upload, and date + time to upload.
+    * Define group types: Camps / Department / Art_Installation
 
 - [ ] **Gate** - Module is active to any user who has GateAdmin flag and for events that has gate.
 
@@ -49,6 +50,8 @@ Each burn event has a start date, and end date, and additional parameters of the
     * Assign Suppliers [not implemented yet]
     * Upload requested files about the camps (Safety Books, Camp Designs)
     * Copy camp information from old events camps. [not implemented yet]
+    * Create a full activity calendar within the community. Activities can be public or private. [not implemented yet]
+
 - [ ] **Theme Camps Admin** - Module is active to user who has CampsAdmin flag and for events that has camps.
     User can be only in one Camp at a time.
     These Modules allow the Camps Admin to do:
@@ -74,11 +77,3 @@ Each burn event has a start date, and end date, and additional parameters of the
 - [ ] **Art Installation Admins**
 - [ ] **Volunteers** 
 - [ ] **Midburn Association**
-
-    * Define group types: Camps / Department / Art_Installation
-    * Who has the ability to add to group:
-    * For departments, copy departments from event
-    * For Art Installation, load art installations from dreams db.
-    * User who login and manager of last year camps, can copy the camp from last year, with all the values of the users in the camp (without registration).
-    * Groups can have option to upload files.
-    * Content Calendar to specify the content during the event.
