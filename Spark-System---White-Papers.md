@@ -28,6 +28,7 @@ Each burn event has a start date, and end date, and additional parameters of the
     * For each group, files schema for upload, and date + time to upload.
     * Define group types: Camps / Department / Art_Installation
 
+### The Gate
 - [ ] **Gate** - Module is active to any user who has GateAdmin flag and for events that has gate.
 
     Gate module synchronize the tickets from the billing & profile datasource, and register the ticket within the ticket code to its event.
