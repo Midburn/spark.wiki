@@ -68,13 +68,28 @@ Each burn event has a start date, and end date, and additional parameters of the
     The production management works the same as Theme Camps, with some different: 
     * The Department Admin can add users and approve them.
     * Different properties for department
-    * User can be with more than one department. 
+    * User Profile can be with more than one department. 
 
 - [ ] **Production Department Admin** Module is active for user who has ProdDepsAdmin, and the event has departments.
 
     The Production Departments Admin, works like Theme Camps Admin.
 
-- [ ] **Art Installation**
-- [ ] **Art Installation Admins**
+- [ ] **Art Installation** Module is active for user who is approved in at least one art_installation, and the event has art_installation
+
+     The Art Installation works the same as Theme Camps, with some different:
+     * The Art Installation Admin can add users and approve them.
+     * Different properties for art installation
+     * User Profile can be with more than one art installation
+     * The Art Installation will be synced from external system, and will hold only the members structure.
+
+- [ ] **Art Installation Admins** Module is active for user who has ArtInstAdmin, and the event has art_installation flag.
+
+     The Art Installation
 - [ ] **Volunteers** 
 - [ ] **Midburn Association**
+
+- [ ] Theme Camps Viewer and search [IMPLEMENTED]
+     The Theme Camps API is open (for camps that are public), and can be visible and searchable in external web forms.
+
+- [ ] Art Installation Viewer and search [NOT IMPLEMENTED]
+     The Art Installation API is open (for public art installation), and can be visible and searchable in external web forms.
