@@ -88,8 +88,17 @@ Each burn event has a start date, and end date, and additional parameters of the
 - [ ] **Volunteers** 
 - [ ] **Midburn Association**
 
-- [ ] Theme Camps Viewer and search [IMPLEMENTED]
+- [ ] Theme Camps Viewer and search [IMPLEMENTED]    
      The Theme Camps API is open (for camps that are public), and can be visible and searchable in external web forms.
 
-- [ ] Art Installation Viewer and search [NOT IMPLEMENTED]
+- [ ] Art Installation Viewer and search [NOT IMPLEMENTED]    
      The Art Installation API is open (for public art installation), and can be visible and searchable in external web forms.
+
+## The DB Layer
+The Spark platform on initialize, creating a db, with all of its data structures.
+The DB contains:
+events table, which hold the events information, with primary key event_id 
+users table, which hold all the users information and properties
+groups table, which hold all communities data, unique by the event_id flag and community type (theme_camps,art_installation,production_departments etc)
+groups_members, communities members
+tickets table, which hold the ticket 
