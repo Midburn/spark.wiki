@@ -35,7 +35,7 @@ Each burn event has a start date, and end date, and additional parameters of the
     It allow to ticket-in and ticket-out users, and to limit user event entrance by early arrival limits.
     Gives statistics about the event: number of burners in the event, hourly and 24 hours statistics.
 
-### Spark Groups (Communities)
+### Spark Communities (Groups)
 - [ ] **Theme Camps** - Module is active to any logged user and for events that has camps.
 
     For users, they can do the following:
@@ -102,3 +102,9 @@ users table, which hold all the users information and properties
 groups table, which hold all communities data, unique by the event_id flag and community type (theme_camps,art_installation,production_departments etc)
 groups_members, communities members
 tickets table, which hold the ticket 
+
+## Communities Properties
+The Spark Communities has several properties:
+- [ ] PreSaleTicketQuotaAssigned - The Admin of the community type (Camps,Art,Prod etc...) has a way to update for the community how many quota for presale to be bought. After ward, the Manager of the community can set update to whom assign the Ticket (upto the quota).
+- [ ] EarlyArrivalAssigned - The Admin of the community type (Camps,Art,Prod) has a way to update for the community how many quota for early arrival we need to set. The Gate system use that info, to allow maximum of entrance on early stage to the event.
+- [ ] Position - Community position during the event
