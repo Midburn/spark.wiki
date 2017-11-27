@@ -1,6 +1,6 @@
 # Hangasha - mini CRM
 
-The basic idea is to help team **Hangasha (team)** manage their relationship with **Mungashim (users)**.
+The basic idea is to help **Hangasha (team)** manage their relationship with **Mungashim (users)**.
 
 But, this might help other production teams. 
 If so, this could be designed as a mini CRM for Spark.
